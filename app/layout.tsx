@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Naviretos AI 🎄 - El juego definitivo para tus fiestas",
-  description: "Rompe el hielo en tus reuniones navideñas con retos generados por IA. Diversión personalizada para amigos, familia o parejas.",
+  title: "Naviretos 🎄 - ¡Dale vida a tus fiestas!",
+  description: "El juego definitivo para romper el hielo esta Navidad. Retos divertidos y personalizados para jugar con amigos, familia o pareja. ¡Asegura las risas en tu reunión!",
   openGraph: {
-    title: "Naviretos AI 🎁",
-    description: "¡Desafíos navideños épicos creados por Inteligencia Artificial!",
+    title: "Naviretos: El alma de la fiesta 🎁",
+    description: "¡Prepárate para la mejor noche! Desafíos navideños que harán que nadie se quede sentado. ¿Te atreves?",
     images: [
       {
-        url: "/og-image.png", // Asumiendo que existirá o se usará una por defecto
+        url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Naviretos AI - Retos de Navidad",
+        alt: "Naviretos - El juego de retos navideños",
       },
     ],
     locale: "es_ES",
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Naviretos AI 🎄",
-    description: "Retos navideños con IA para fiestas inolvidables.",
+    title: "Naviretos 🎄",
+    description: "Los mejores retos para que tus fiestas de Navidad sean épicas.",
   },
 };
 
